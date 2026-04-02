@@ -1,0 +1,8 @@
+{
+  "name": "council",
+  "version": "1.0.0",
+  "description": "Multi-model decision engine — 5 advisors (Claude + GPT-5.4 + Gemini) with anonymous peer review.",
+  "author": {
+    "name": "Mtarcure"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-council",
+  "owner": {
+    "name": "Mtarcure"
+  },
+  "metadata": {
+    "description": "5 AI advisors across 3 model families debate your question with anonymous peer review.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "council",
+      "description": "Multi-model decision engine — 5 advisors (Claude + GPT-5.4 + Gemini) with anonymous peer review.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mtarcure"
+      },
+      "source": "./plugins/council"
+    }
+  ]
+}
